@@ -38,3 +38,13 @@ results/
 
 # 本地工作指南（不入库）
 AGENTS.md
+
+# PPT 生成过程产生的临时文件（不入库）
+_assets/
+_qa/
+_tmp_*
+_export.ps1
+_*.txt
+
+# 南京大学 PPT 模板（原版模板，不入库）
+南京大学模板-*.pptx
