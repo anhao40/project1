@@ -159,7 +159,7 @@ add_text(s, 0.95, 4.45, 11.5, 0.6,
 add_text(s, 0.95, 5.55, 11.5, 0.4,
          "分工：设计归因 / 工程 / 执行 / 表达（四条线并行）",
          size=14, color=LIGHT2)
-add_text(s, 0.95, 6.25, 11.5, 0.4, "汇报人：组长　|　2026-11-24",
+add_text(s, 0.95, 6.25, 11.5, 0.4, "汇报人：组长　|　2026-12-08",
          size=14, color=WHITE)
 
 # ================= 页 2 · 目录 =================
@@ -222,7 +222,7 @@ for i, (t, l1, l2, l3) in enumerate(cards):
     add_text(s, x + 0.22, 4.4, 2.4, 0.5, l3, size=12,
              color=LIGHT2 if is_k else GRAY)
 add_text(s, ML, 5.55, CW, 0.6,
-         "理论值：权重 5.79 GiB ÷ 320 GB/s ≈ 18 ms/token ≈ 55 tok/s（单请求 decode 带宽天花板）",
+         "理论值：权重 5.79 GiB（约 6.22 GB）÷ 320 GB/s ≈ 19.4 ms/token ≈ 51.5 tok/s（单请求 decode 带宽天花板）",
          size=14, bold=True, color=PURPLE)
 footer(s, 4)
 
@@ -383,9 +383,9 @@ footer(s, 10)
 s = new_slide()
 header(s, "剩余工作")
 items = [
-    ("P4 收尾", "一键复现脚本 run_all.sh 收尾；实验报告按 10 节骨架撰写"),
-    ("硬件对照", "H800 / A100（sm80+）才能测前缀共享，补一组对照"),
-    ("归因表定稿", "连续批 11.7×（k=1 补跑 5 遍）；显存调参与量化不贡献吞吐；前缀共享如实标注"),
+    ("报告定稿", "逐项核对数字与图注，完成报告定稿"),
+    ("硬件补测", "H800 / A100（sm80+）补测前缀共享，补齐归因链"),
+    ("可选深化", "结题前尝试投机解码简化实现（自选，不影响主线）"),
 ]
 for i, (t, d) in enumerate(items):
     y = 2.0 + i * 1.5
@@ -414,7 +414,7 @@ for (t, d), (x, y) in zip(roles, pos):
     add_text(s, x + 0.3, y + 0.2, 5.3, 0.5, t, size=17, bold=True, color=PURPLE)
     add_text(s, x + 0.3, y + 0.72, 5.3, 0.7, d, size=12.5, color=DARK, line_spacing=1.05)
 add_text(s, ML, 5.6, CW, 1.0,
-         "里程碑：本周 P1+P2 → 下周 P3 → 最后一周 P4 收敛写报告\n"
+         "里程碑：已完成 P0–P3 实验与数据分析\n"
          "协作机制：GitHub Issue 派任务 · 实验数据当天回传本地 · 每阶段开 15 分钟同步会",
          size=13, bold=True, color=PURPLE, line_spacing=1.3)
 footer(s, 12)
