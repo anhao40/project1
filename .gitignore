@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 模型权重与缓存（绝不提交，太大了）
+models/
+*.safetensors
+*.bin
+*.gguf
+*.ckpt
+
+# 大数据文件
+*.parquet
+*.h5
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+
+# run_all.sh 的输出目录（日志/数据副本，不进仓库）
+results/
+
+# 本地临时自检
+.dryrun/
+
+# 工作区本地数据（会话记忆等）
+.workbuddy/
+
+# 本地服务器信息 / 明文密钥（绝不提交）
+.env
+.env.*
+
+# 本地工作指南（不入库）
+AGENTS.md
+
+# PPT 生成过程产生的临时文件（不入库）
+_assets/
+_qa/
+_tmp_*
+_export.ps1
+_*.txt
+
+# 南京大学 PPT 模板（原版模板，不入库）
+南京大学模板-*.pptx

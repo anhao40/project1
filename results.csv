@@ -1,0 +1,76 @@
+run_id,ts,exp,backend,model,quant,n_req,in_len,out_len,batch,max_num_seqs,gpu_mem_util,prefix_cache,rep,latency_s,throughput_tok_s,peak_mem_gb,ttft_ms,tpot_ms,p99_ttft_ms,p99_e2e_ms,note
+1122-2156-E1-hf-b1-r0,2026-11-22 21:56:46,E1,hf,qwen2.5-3b,none,1,512,128,1,-,0.9,0,0,5.693,22.48,5.84,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b1-r1,2026-11-22 21:56:51,E1,hf,qwen2.5-3b,none,1,512,128,1,-,0.9,0,1,5.72,22.38,5.84,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b1-r2,2026-11-22 21:56:57,E1,hf,qwen2.5-3b,none,1,512,128,1,-,0.9,0,2,5.72,22.38,5.84,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b2-r0,2026-11-22 21:57:04,E1,hf,qwen2.5-3b,none,2,512,128,2,-,0.9,0,0,6.082,42.09,5.92,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b2-r1,2026-11-22 21:57:10,E1,hf,qwen2.5-3b,none,2,512,128,2,-,0.9,0,1,6.074,42.15,5.92,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b2-r2,2026-11-22 21:57:16,E1,hf,qwen2.5-3b,none,2,512,128,2,-,0.9,0,2,6.09,42.03,5.92,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b4-r0,2026-11-22 21:57:24,E1,hf,qwen2.5-3b,none,4,512,128,4,-,0.9,0,0,7.631,67.1,6.08,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b4-r1,2026-11-22 21:57:32,E1,hf,qwen2.5-3b,none,4,512,128,4,-,0.9,0,1,7.659,66.85,6.08,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b4-r2,2026-11-22 21:57:40,E1,hf,qwen2.5-3b,none,4,512,128,4,-,0.9,0,2,7.672,66.73,6.08,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b8-r0,2026-11-22 21:57:53,E1,hf,qwen2.5-3b,none,8,512,128,8,-,0.9,0,0,11.127,92.03,6.4,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b8-r1,2026-11-22 21:58:04,E1,hf,qwen2.5-3b,none,8,512,128,8,-,0.9,0,1,11.174,91.64,6.4,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2156-E1-hf-b8-r2,2026-11-22 21:58:15,E1,hf,qwen2.5-3b,none,8,512,128,8,-,0.9,0,2,11.21,91.35,6.4,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2158-E1-hf-b16-r0,2026-11-22 21:58:46,E1,hf,qwen2.5-3b,none,16,512,128,16,-,0.9,0,0,17.974,113.94,7.04,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2158-E1-hf-b16-r1,2026-11-22 21:59:04,E1,hf,qwen2.5-3b,none,16,512,128,16,-,0.9,0,1,18.067,113.36,7.04,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2158-E1-hf-b16-r2,2026-11-22 21:59:22,E1,hf,qwen2.5-3b,none,16,512,128,16,-,0.9,0,2,18.131,112.96,7.04,,,,,Tesla T4; torch=2.8.0+cu128; repeat=3; static batch
+1122-2159-E1-vllm-b1-sd-r0,2026-11-22 22:00:13,E1,vllm,qwen2.5-3b,none,1,512,128,1,default,0.9,0,0,3.857,33.18,11.72,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b1-sd-r1,2026-11-22 22:00:17,E1,vllm,qwen2.5-3b,none,1,512,128,1,default,0.9,0,1,3.88,32.99,11.72,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b1-sd-r2,2026-11-22 22:00:21,E1,vllm,qwen2.5-3b,none,1,512,128,1,default,0.9,0,2,3.919,32.66,11.72,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b2-sd-r0,2026-11-22 22:00:25,E1,vllm,qwen2.5-3b,none,2,512,128,2,default,0.9,0,0,4.161,61.52,11.76,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b2-sd-r1,2026-11-22 22:00:29,E1,vllm,qwen2.5-3b,none,2,512,128,2,default,0.9,0,1,4.161,61.52,11.76,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b2-sd-r2,2026-11-22 22:00:33,E1,vllm,qwen2.5-3b,none,2,512,128,2,default,0.9,0,2,4.166,61.46,11.76,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b4-sd-r0,2026-11-22 22:00:38,E1,vllm,qwen2.5-3b,none,4,512,128,4,default,0.9,0,0,4.571,112.01,11.83,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b4-sd-r1,2026-11-22 22:00:43,E1,vllm,qwen2.5-3b,none,4,512,128,4,default,0.9,0,1,4.569,112.06,11.83,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b4-sd-r2,2026-11-22 22:00:47,E1,vllm,qwen2.5-3b,none,4,512,128,4,default,0.9,0,2,4.574,111.95,11.83,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b8-sd-r0,2026-11-22 22:00:53,E1,vllm,qwen2.5-3b,none,8,512,128,8,default,0.9,0,0,5.454,187.77,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b8-sd-r1,2026-11-22 22:00:59,E1,vllm,qwen2.5-3b,none,8,512,128,8,default,0.9,0,1,5.455,187.71,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2159-E1-vllm-b8-sd-r2,2026-11-22 22:01:04,E1,vllm,qwen2.5-3b,none,8,512,128,8,default,0.9,0,2,5.467,187.31,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2201-E1-vllm-b16-sd-r0,2026-11-22 22:01:59,E1,vllm,qwen2.5-3b,none,16,512,128,16,default,0.9,0,0,6.968,293.93,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2201-E1-vllm-b16-sd-r1,2026-11-22 22:02:06,E1,vllm,qwen2.5-3b,none,16,512,128,16,default,0.9,0,1,7.028,291.39,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2201-E1-vllm-b16-sd-r2,2026-11-22 22:02:14,E1,vllm,qwen2.5-3b,none,16,512,128,16,default,0.9,0,2,7.073,289.56,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1122-2202-E2-a-vllm-b32-s1-r0,2026-11-22 22:04:58,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,1,0.9,0,0,135.909,30.14,12.81,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2202-E2-a-vllm-b32-s1-r1,2026-11-22 22:07:41,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,1,0.9,0,1,162.258,25.24,12.81,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2207-E2-a-vllm-b32-s4-r0,2026-11-22 22:08:47,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,4,0.9,0,0,36.645,111.77,12.93,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2207-E2-a-vllm-b32-s4-r1,2026-11-22 22:09:24,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,4,0.9,0,1,37.003,110.69,12.93,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2209-E2-a-vllm-b32-s16-r0,2026-11-22 22:10:09,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,16,0.9,0,0,14.146,289.56,13.08,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2209-E2-a-vllm-b32-s16-r1,2026-11-22 22:10:24,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,16,0.9,0,1,14.353,285.38,13.08,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2210-E2-a-vllm-b32-s32-r0,2026-11-22 22:11:07,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,32,0.9,0,0,10.773,380.21,13.08,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2210-E2-a-vllm-b32-s32-r1,2026-11-22 22:11:18,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,32,0.9,0,1,11.218,365.12,13.08,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2211-E2-d-vllm-b32-sd-r0,2026-11-22 22:12:17,E2-d,vllm,qwen2.5-3b,fp16,32,512,128,32,default,0.9,0,0,10.67,383.87,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2211-E2-d-vllm-b32-sd-r1,2026-11-22 22:12:28,E2-d,vllm,qwen2.5-3b,fp16,32,512,128,32,default,0.9,0,1,10.816,378.69,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2215-E2-b-vllm-b16-sd-r0,2026-11-22 22:15:53,E2-b,vllm,qwen2.5-3b,none,16,512,128,16,default,0.7,0,0,6.684,306.42,9.08,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2215-E2-b-vllm-b16-sd-r1,2026-11-22 22:15:59,E2-b,vllm,qwen2.5-3b,none,16,512,128,16,default,0.7,0,1,6.761,302.92,9.08,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2216-E2-b-vllm-b16-sd-r0,2026-11-22 22:16:54,E2-b,vllm,qwen2.5-3b,none,16,512,128,16,default,0.9,0,0,6.788,301.7,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2216-E2-b-vllm-b16-sd-r1,2026-11-22 22:17:01,E2-b,vllm,qwen2.5-3b,none,16,512,128,16,default,0.9,0,1,6.851,298.92,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2217-E2-c-vllm-b16-sd-r0,2026-11-22 22:17:56,E2-c,vllm,qwen2.5-3b,none,16,512,128,16,default,0.9,0,0,6.842,299.34,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2217-E2-c-vllm-b16-sd-r1,2026-11-22 22:18:03,E2-c,vllm,qwen2.5-3b,none,16,512,128,16,default,0.9,0,1,6.904,296.62,11.99,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2257-E2-b-vllm-b16-sd-r0,2026-11-22 22:58:17,E2-b,vllm,qwen2.5-3b,none,16,512,128,16,default,0.6,0,0,6.694,305.95,7.62,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2257-E2-b-vllm-b16-sd-r1,2026-11-22 22:58:24,E2-b,vllm,qwen2.5-3b,none,16,512,128,16,default,0.6,0,1,6.715,305.01,7.62,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2259-E2-d-vllm-b32-sd-r0,2026-11-22 23:00:13,E2-d,vllm,qwen2.5-3b-awq,awq,32,512,128,32,default,0.9,0,0,10.992,372.63,12.03,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+1122-2259-E2-d-vllm-b32-sd-r1,2026-11-22 23:00:24,E2-d,vllm,qwen2.5-3b-awq,awq,32,512,128,32,default,0.9,0,1,11.251,364.07,12.03,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=2; continuous batching
+E3-k1-r0-1795412803,2026-11-23 13:46:43,E3,vllm,qwen2.5-3b,none,32,512,128,1,1,,0,0,121.515,33.71,,54792.3,28.56,108960.5,112626.3,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k1-r1-1795412929,2026-11-23 13:48:49,E3,vllm,qwen2.5-3b,none,32,512,128,1,1,,0,1,123.816,33.08,,56122.7,29.07,111214.5,114917.2,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k2-r0-1795413048,2026-11-23 13:50:48,E3,vllm,qwen2.5-3b,none,32,512,128,2,2,,0,0,65.829,62.22,,27256.7,29.94,54419.8,58229.0,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k2-r1-1795413117,2026-11-23 13:51:57,E3,vllm,qwen2.5-3b,none,32,512,128,2,2,,0,1,66.461,61.63,,27476.7,31.27,54883.5,58821.2,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k4-r0-1795413207,2026-11-23 13:53:27,E3,vllm,qwen2.5-3b,none,32,512,128,4,4,,0,0,36.285,112.88,,12430.3,33.52,24770.7,28949.1,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k4-r1-1795413246,2026-11-23 13:54:06,E3,vllm,qwen2.5-3b,none,32,512,128,4,4,,0,1,36.611,111.88,,12516.7,34.35,24933.7,29261.8,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k8-r0-1795413321,2026-11-23 13:55:21,E3,vllm,qwen2.5-3b,none,32,512,128,8,8,,0,0,21.835,187.59,,5048.6,40.07,10100.9,15034.5,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k8-r1-1795413345,2026-11-23 13:55:45,E3,vllm,qwen2.5-3b,none,32,512,128,8,8,,0,1,22.015,186.06,,5118.1,40.55,10146.0,15235.2,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k16-r0-1795413414,2026-11-23 13:56:54,E3,vllm,qwen2.5-3b,none,32,512,128,16,16,,0,0,15.228,268.98,,1526.8,51.41,3042.7,9565.2,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k16-r1-1795413432,2026-11-23 13:57:12,E3,vllm,qwen2.5-3b,none,32,512,128,16,16,,0,1,15.309,267.55,,1556.7,52.01,3082.3,9664.8,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k32-r0-1795413499,2026-11-23 13:58:19,E3,vllm,qwen2.5-3b,none,32,512,128,32,32,,0,0,13.221,309.81,,166.4,62.26,227.2,9698.3,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k32-r1-1795413514,2026-11-23 13:58:34,E3,vllm,qwen2.5-3b,none,32,512,128,32,32,,0,1,13.298,308.03,,174.5,62.93,196.3,9776.9,vllm-server; rate=4.0/s; n=32; in=512/out=128
+E3-k4-r0-1795413888,2026-11-23 14:04:48,E3b,vllm,qwen2.5-3b,none,64,512,128,4,4,,0,0,71.325,114.85,,31938.1,30.5,63602.5,67500.3,vllm-server; rate=16.0/s; n=64; in=512/out=128
+E3-k8-r0-1795413984,2026-11-23 14:06:24,E3b,vllm,qwen2.5-3b,none,64,512,128,8,8,,0,0,42.222,194.02,,17616.7,32.33,34513.4,38625.8,vllm-server; rate=16.0/s; n=64; in=512/out=128
+E3-k16-r0-1795414065,2026-11-23 14:07:45,E3b,vllm,qwen2.5-3b,none,64,512,128,16,16,,0,0,27.387,299.12,,9971.6,40.62,19231.7,24309.6,vllm-server; rate=16.0/s; n=64; in=512/out=128
+E3-k32-r0-1795414140,2026-11-23 14:09:00,E3b,vllm,qwen2.5-3b,none,64,512,128,32,32,,0,0,20.807,393.71,,5894.3,59.91,11308.8,18734.1,vllm-server; rate=16.0/s; n=64; in=512/out=128
+1123-1554-E2-a-vllm-b32-s1-r0,2026-11-23 15:56:32,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,1,0.9,0,0,121.433,33.73,12.81,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1123-1554-E2-a-vllm-b32-s1-r1,2026-11-23 15:58:38,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,1,0.9,0,1,126.111,32.48,12.81,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+1123-1554-E2-a-vllm-b32-s1-r2,2026-11-23 16:00:47,E2-a,vllm,qwen2.5-3b,none,32,512,128,32,1,0.9,0,2,128.808,31.8,12.81,,,,,Tesla T4; torch=2.8.0+cu128; vllm=0.10.2; repeat=3; continuous batching
+E3-k8-r0-1795421451,2026-11-23 16:10:51,E3-low,vllm,qwen2.5-3b,none,32,512,128,8,8,,0,0,34.997,117.04,,160.8,35.1,216.8,4664.6,vllm-server; rate=1.0/s; n=32; in=512/out=128
+E3-k8-r1-1795421488,2026-11-23 16:11:28,E3-low,vllm,qwen2.5-3b,none,32,512,128,8,8,,0,1,34.992,117.06,,164.6,35.55,181.9,4727.8,vllm-server; rate=1.0/s; n=32; in=512/out=128
+E3-k16-r0-1795421579,2026-11-23 16:12:59,E3-low,vllm,qwen2.5-3b,none,32,512,128,16,16,,0,0,35.002,117.02,,161.2,35.45,224.5,4701.0,vllm-server; rate=1.0/s; n=32; in=512/out=128
+E3-k16-r1-1795421616,2026-11-23 16:13:36,E3-low,vllm,qwen2.5-3b,none,32,512,128,16,16,,0,1,35.022,116.96,,167.1,35.79,188.0,4743.2,vllm-server; rate=1.0/s; n=32; in=512/out=128
+E3-k32-r0-1795421707,2026-11-23 16:15:07,E3-low,vllm,qwen2.5-3b,none,32,512,128,32,32,,0,0,35.004,117.01,,163.0,35.57,217.8,4709.2,vllm-server; rate=1.0/s; n=32; in=512/out=128
+E3-k32-r1-1795421744,2026-11-23 16:15:44,E3-low,vllm,qwen2.5-3b,none,32,512,128,32,32,,0,1,35.039,116.9,,169.8,35.84,183.8,4755.0,vllm-server; rate=1.0/s; n=32; in=512/out=128
