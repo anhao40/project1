@@ -1,0 +1,54 @@
+=== Timestamp ===
+2026-12-22T09:24:11+08:00
+=== Git HEAD ===
+9f28c3f845bd1a2ab56d6f97289cc47efe83f9d6
+=== GPU ===
+Tue Dec 22 09:24:11 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.124.04             Driver Version: 570.124.04     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       On  |   00000000:00:06.0 Off |                    0 |
+| N/A   32C    P8             15W /   70W |       1MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+=== Python ===
+/root/bayes-tmp/venv/bin/python
+Python 3.12.4
+=== Packages ===
+torch==2.8.0+cu128
+transformers==4.55.2
+numpy==2.2.6
+modelscope==1.40.3
+=== Model dirs ===
+total 4.0K
+drwxr-xr-x 2 root root 4.0K Nov 22 21:47 qwen2.5-3b
+drwxr-xr-x 2 root root  247 Nov 22 22:22 qwen2.5-3b-awq
+=== Target config ===
+total 5.8G
+-rw-r--r-- 1 root root 7.3K Nov 22 21:38 LICENSE
+-rw-r--r-- 1 root root 4.9K Nov 22 21:38 README.md
+-rw-r--r-- 1 root root  661 Nov 22 21:38 config.json
+-rw-r--r-- 1 root root    2 Nov 22 21:38 configuration.json
+-rw-r--r-- 1 root root  242 Nov 22 21:38 generation_config.json
+-rw-r--r-- 1 root root 1.6M Nov 22 21:38 merges.txt
+-rw-r--r-- 1 root root 3.7G Nov 22 21:47 model-00001-of-00002.safetensors
+-rw-r--r-- 1 root root 2.1G Nov 22 21:45 model-00002-of-00002.safetensors
+-rw-r--r-- 1 root root  35K Nov 22 21:38 model.safetensors.index.json
+-rw-r--r-- 1 root root 6.8M Nov 22 21:39 tokenizer.json
+-rw-r--r-- 1 root root 7.2K Nov 22 21:38 tokenizer_config.json
+-rw-r--r-- 1 root root 2.7M Nov 22 21:39 vocab.json
+=== Draft config ===
+=== Command ===
+MODEL_ROOT=/root/bayes-tmp/models TARGET=/root/bayes-tmp/models/qwen2.5-3b DRAFT=/root/bayes-tmp/models/qwen2.5-0.5b GAMMA='2 4 8' REPEAT=3 bash P5/run_p5.sh

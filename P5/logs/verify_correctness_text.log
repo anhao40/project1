@@ -1,0 +1,10 @@
+[B4] Loading target=/root/bayes-tmp/models/qwen2.5-3b draft=/root/bayes-tmp/models/qwen2.5-0.5b (float16) ...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.19s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.64s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.72s/it]
+[B4] Banned EOS token IDs (matching min_new_tokens=128): (151645, 151643)
+[B4] Prompt mode=text, shape=(1, 512)
+[B4] Target greedy baseline: len=128, unique_tokens=28/128, latency=5.699s (prefill=0.195s), tok/s=22.46
+[B4] Cross-check HF generate(repetition_penalty=1.0) vs target_greedy_decode: EXACT MATCH
+[B4] [PASS] gamma=2: EXACT MATCH (128 tokens), accept_rate=0.7879, rounds=50, tok/s=24.43
+[B4] [PASS] gamma=4: EXACT MATCH (128 tokens), accept_rate=0.7015, rounds=34, tok/s=23.02
+[B4] [PASS] gamma=8: EXACT MATCH (128 tokens), accept_rate=0.5833, rounds=23, tok/s=19.99
+[B4] ALL GAMMA CORRECTNESS CHECKS PASSED.

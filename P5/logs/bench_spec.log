@@ -1,0 +1,23 @@
+[B5] Loading target=/root/bayes-tmp/models/qwen2.5-3b draft=/root/bayes-tmp/models/qwen2.5-0.5b (float16) ...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.23s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.68s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.77s/it]
+[B5] Warmup (gamma=2, out_len=8) ...
+[B5] Sanity target greedy: latency=5.598s (prefill=0.199s), tok/s=22.86 (E1 HF baseline=22.38)
+  gamma=2  rep=0  latency= 4.884s (pf=0.261s)  tok/s= 26.21  speedup=1.171x  accept=0.8710  rounds= 47  peak_mem=6.85 GB
+  gamma=2  rep=1  latency= 4.863s (pf=0.258s)  tok/s= 26.32  speedup=1.176x  accept=0.8710  rounds= 47  peak_mem=6.85 GB
+  gamma=2  rep=2  latency= 4.863s (pf=0.252s)  tok/s= 26.32  speedup=1.176x  accept=0.8710  rounds= 47  peak_mem=6.85 GB
+  gamma=4  rep=0  latency= 5.003s (pf=0.259s)  tok/s= 25.58  speedup=1.143x  accept=0.8017  rounds= 31  peak_mem=6.85 GB
+  gamma=4  rep=1  latency= 4.982s (pf=0.251s)  tok/s= 25.69  speedup=1.148x  accept=0.8017  rounds= 31  peak_mem=6.85 GB
+  gamma=4  rep=2  latency= 4.993s (pf=0.258s)  tok/s= 25.64  speedup=1.146x  accept=0.8017  rounds= 31  peak_mem=6.85 GB
+  gamma=8  rep=0  latency= 5.510s (pf=0.257s)  tok/s= 23.23  speedup=1.038x  accept=0.6923  rounds= 20  peak_mem=6.85 GB
+  gamma=8  rep=1  latency= 5.507s (pf=0.257s)  tok/s= 23.24  speedup=1.039x  accept=0.6923  rounds= 20  peak_mem=6.85 GB
+  gamma=8  rep=2  latency= 5.518s (pf=0.259s)  tok/s= 23.20  speedup=1.036x  accept=0.6923  rounds= 20  peak_mem=6.85 GB
+
+=== P5 Speculative Decoding Summary (median) ===
+  gamma | accept_rate | decode_tok/s | pure_tok/s   | vs_HF     | peak_mem
+  ------------------------------------------------------------------------
+      2 |     0.8710 |        26.32 |        27.76 |     1.176x |     6.85 GB
+      4 |     0.8017 |        25.64 |        27.03 |     1.146x |     6.85 GB
+      8 |     0.6923 |        23.23 |        24.36 |     1.038x |     6.85 GB
+
+Wrote 12 rows -> P5/results_spec.csv
+Wrote 14 rows -> P5/acceptance_by_pos.csv

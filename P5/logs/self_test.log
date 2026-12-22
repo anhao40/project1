@@ -1,0 +1,9 @@
+Running P5 spec_decode.py CPU self-tests ...
+  [PASS] 1/7 all-reject (gamma=4, accept_rate=0.0, exact match, len=128)
+  [PASS] 2/7 all-accept (gamma=1/2/4/8, accept_rate=1.0, exact match, len=128)
+  [PASS] 3/7 mixed accept (gamma=2/4/8, monotonic pos stats, exact match, len=128)
+  [PASS] 4/7 edge prompt lengths (prompt_len=1, 7, exact match, len=128)
+  [PASS] 5/7 EOS masking (eos_id=99 suppressed, exact match, len=128)
+  [PASS] 6/7 mainline results.csv write guard
+  [PASS] 7/7 CSV writers (SPEC_FIELDS / POS_FIELDS schema verified)
+ALL 7 SELF-TESTS PASSED.
